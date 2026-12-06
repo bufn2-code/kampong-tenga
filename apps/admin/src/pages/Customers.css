@@ -1,0 +1,269 @@
+.kt-customers-page {
+  min-width: 0;
+}
+
+.kt-customer-overview {
+  display: grid;
+  grid-template-columns: minmax(220px, 280px);
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.kt-customer-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 22px 24px;
+  background: #ffffff;
+  border: 1px solid #e8eee9;
+  border-radius: 14px;
+}
+
+.kt-customer-stat > span {
+  color: #718078;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.kt-customer-stat > strong {
+  color: #25352d;
+  font-family: "Manrope", sans-serif;
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.kt-customer-stat > small {
+  color: #89958e;
+  font-size: 12px;
+}
+
+.kt-customer-surface {
+  min-width: 0;
+  overflow: hidden;
+}
+
+.kt-customer-list-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 23px 25px 18px;
+}
+
+.kt-customer-list-heading h2 {
+  margin: 0;
+  color: #25352d;
+  font-family: "Manrope", sans-serif;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.kt-customer-list-heading p {
+  margin: 6px 0 0;
+  color: #849188;
+  font-size: 13px;
+}
+
+.kt-customer-toolbar {
+  display: flex;
+  align-items: center;
+  padding: 0 25px 20px;
+}
+
+.kt-customer-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: min(100%, 390px);
+  height: 43px;
+  padding: 0 13px;
+  background: #ffffff;
+  border: 1px solid #e1e9e3;
+  border-radius: 9px;
+  color: #829087;
+}
+
+.kt-customer-search > span {
+  font-size: 23px;
+  line-height: 1;
+}
+
+.kt-customer-search input {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #25352d;
+  font: inherit;
+  font-size: 13px;
+}
+
+.kt-customer-search input::placeholder {
+  color: #a0aaa3;
+}
+
+.kt-customer-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.kt-customer-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.kt-customer-table thead {
+  background: #f7f9f7;
+}
+
+.kt-customer-table th {
+  padding: 14px 25px;
+  color: #7d8981;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.045em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.kt-customer-table td {
+  padding: 15px 25px;
+  border-top: 1px solid #edf1ed;
+  color: #59675e;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.kt-customer-name {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.kt-customer-name strong {
+  color: #2d3d33;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.kt-customer-avatar {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  flex: 0 0 36px;
+  place-items: center;
+  border-radius: 50%;
+  background: #eaf3ed;
+  color: #267c57;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.kt-customer-id {
+  color: #718078;
+  font-family: monospace;
+  font-size: 12px;
+}
+
+.kt-customer-table-footer {
+  padding: 16px 25px;
+  border-top: 1px solid #edf1ed;
+  color: #87938b;
+  font-size: 12px;
+}
+
+.kt-customer-feedback,
+.kt-customer-empty {
+  display: flex;
+  min-height: 210px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 30px;
+  text-align: center;
+}
+
+.kt-customer-feedback {
+  color: #7e8b82;
+  font-size: 13px;
+}
+
+.kt-customer-error strong {
+  color: #b54747;
+}
+
+.kt-customer-error span {
+  max-width: 440px;
+  color: #87938b;
+  line-height: 1.6;
+}
+
+.kt-customer-spinner {
+  width: 27px;
+  height: 27px;
+  border: 3px solid #e5eee8;
+  border-top-color: #267c57;
+  border-radius: 50%;
+  animation: kt-customer-spin 0.8s linear infinite;
+}
+
+@keyframes kt-customer-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.kt-customer-empty-icon {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  border-radius: 14px;
+  background: #edf5ef;
+  color: #267c57;
+  font-size: 25px;
+}
+
+.kt-customer-empty h3 {
+  margin: 3px 0 0;
+  color: #35453b;
+  font-family: "Manrope", sans-serif;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.kt-customer-empty p {
+  max-width: 390px;
+  margin: 0;
+  color: #87938b;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+@media (max-width: 640px) {
+  .kt-customer-overview {
+    grid-template-columns: 1fr;
+  }
+
+  .kt-customer-list-heading {
+    padding: 20px 17px 15px;
+  }
+
+  .kt-customer-toolbar {
+    padding: 0 17px 17px;
+  }
+
+  .kt-customer-table th,
+  .kt-customer-table td {
+    padding-right: 17px;
+    padding-left: 17px;
+  }
+
+  .kt-customer-table-footer {
+    padding-right: 17px;
+    padding-left: 17px;
+  }
+}

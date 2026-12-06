@@ -1,0 +1,205 @@
+
+.kt-receipt-settings {
+  padding: 24px;
+  min-width: 0;
+}
+
+.kt-receipt-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 0.85fr);
+  gap: 25px;
+  align-items: start;
+}
+
+.kt-receipt-editor {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+
+.kt-receipt-editor-section {
+  display: grid;
+  gap: 12px;
+  padding-bottom: 19px;
+  border-bottom: 1px solid #edf1ed;
+}
+
+.kt-receipt-editor-section h3,
+.kt-receipt-preview-heading h3 {
+  margin: 0;
+  color: #35453b;
+  font: 800 16px "Manrope", sans-serif;
+}
+
+.kt-receipt-editor-section > label {
+  display: grid;
+  gap: 7px;
+  color: #526257;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.kt-receipt-editor-section input:not([type="checkbox"]),
+.kt-receipt-editor-section textarea,
+.kt-receipt-editor-section select {
+  width: 100%;
+  min-width: 0;
+  min-height: 43px;
+  padding: 10px 12px;
+  border: 1px solid #dfe7e0;
+  border-radius: 8px;
+  outline: none;
+  background: #fff;
+  color: #35453b;
+  font: inherit;
+  font-size: 13px;
+}
+
+.kt-receipt-editor-section textarea {
+  resize: vertical;
+}
+
+.kt-receipt-editor-section input:focus,
+.kt-receipt-editor-section textarea:focus,
+.kt-receipt-editor-section select:focus {
+  border-color: #83b596;
+  box-shadow: 0 0 0 3px rgba(87, 151, 108, 0.11);
+}
+
+.kt-receipt-visibility-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px;
+}
+
+.kt-receipt-visibility-option {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 40px;
+  padding: 9px 11px;
+  border: 1px solid #e6ece7;
+  border-radius: 8px;
+  color: #526257;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.kt-receipt-visibility-option:has(input:checked) {
+  border-color: #b6d0bc;
+  background: #f3f8f4;
+}
+
+.kt-receipt-visibility-option input {
+  width: 16px;
+  height: 16px;
+  accent-color: #397b55;
+}
+
+.kt-receipt-editor-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.kt-receipt-editor-actions button {
+  min-height: 44px;
+}
+
+.kt-receipt-editor-actions button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.kt-receipt-preview-column {
+  position: sticky;
+  top: 20px;
+  min-width: 0;
+}
+
+.kt-receipt-preview-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 13px;
+}
+
+.kt-receipt-preview-heading p {
+  margin: 5px 0 0;
+  color: #87938b;
+  font-size: 12px;
+}
+
+.kt-receipt-preview-heading > span {
+  padding: 6px 10px;
+  border-radius: 7px;
+  background: #edf4ee;
+  color: #477b56;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.kt-receipt-preview-stage {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px 10px;
+  border: 1px solid #e8eee9;
+  border-radius: 11px;
+  background: #f3f5f2;
+  overflow: auto;
+  max-height: 780px;
+}
+
+.kt-receipt-preview-hint {
+  margin: 12px 0 0;
+  color: #87938b;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.kt-receipt-loading {
+  padding: 35px;
+  color: #87938b;
+  text-align: center;
+}
+
+@media (max-width: 1000px) {
+  .kt-receipt-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .kt-receipt-preview-column {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  .kt-receipt-settings {
+    padding: 17px;
+  }
+
+  .kt-receipt-visibility-list {
+    grid-template-columns: 1fr;
+  }
+
+  .kt-receipt-editor-actions {
+    flex-direction: column-reverse;
+  }
+
+  .kt-receipt-editor-actions button {
+    width: 100%;
+  }
+}
+
+.kt-receipt-capture-host {
+  position: fixed;
+  top: 0;
+  left: -10000px;
+  z-index: 9999;
+  width: max-content;
+  background: #fff;
+  pointer-events: none;
+}

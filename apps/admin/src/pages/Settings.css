@@ -1,0 +1,919 @@
+
+.kt-settings-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.kt-settings-heading {
+  margin-bottom: 0;
+}
+
+.kt-settings-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.kt-settings-stat {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 104px;
+  padding: 19px 21px;
+}
+
+.kt-settings-stat-icon {
+  width: 44px;
+  height: 44px;
+  flex: 0 0 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.kt-settings-stat-icon.owner {
+  color: #8a713a;
+  background: #f5f0e3;
+}
+
+.kt-settings-stat-icon.admin {
+  color: #347b58;
+  background: #eaf4ed;
+}
+
+.kt-settings-stat-icon.invitation {
+  color: #557c9d;
+  background: #edf3f8;
+  font-size: 20px;
+}
+
+.kt-settings-stat > div:last-child {
+  display: grid;
+  gap: 5px;
+}
+
+.kt-settings-stat span {
+  color: #849087;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.kt-settings-stat strong {
+  color: #304238;
+  font: 800 25px "Manrope", sans-serif;
+}
+
+.kt-settings-card {
+  min-width: 0;
+  padding: 23px;
+}
+
+.kt-settings-card-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 21px;
+}
+
+.kt-settings-card-heading h2 {
+  margin: 0;
+  color: #35453b;
+  font: 800 17px "Manrope", sans-serif;
+}
+
+.kt-settings-card-heading p {
+  margin: 7px 0 0;
+  color: #87938b;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.kt-settings-owner-label,
+.kt-settings-count {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 28px;
+  padding: 0 10px;
+  border-radius: 7px;
+  background: #f1f5f1;
+  color: #64766a;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.kt-settings-owner-label {
+  background: #f5f0e3;
+  color: #8a713a;
+}
+
+.kt-admin-invite-form {
+  display: grid;
+  gap: 9px;
+}
+
+.kt-admin-invite-form > label {
+  color: #526257;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.kt-admin-invite-controls {
+  display: flex;
+  align-items: stretch;
+  gap: 10px;
+}
+
+.kt-admin-invite-controls input {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 0 13px;
+  border: 1px solid #dfe7e0;
+  border-radius: 9px;
+  outline: none;
+  background: #fff;
+  color: #35453b;
+  font: inherit;
+  font-size: 13px;
+  transition: border-color 0.18s, box-shadow 0.18s;
+}
+
+.kt-admin-invite-controls input::placeholder {
+  color: #a4afa7;
+}
+
+.kt-admin-invite-controls input:focus {
+  border-color: #83b596;
+  box-shadow: 0 0 0 3px rgba(87, 151, 108, 0.11);
+}
+
+.kt-settings-primary-button,
+.kt-settings-secondary-button {
+  min-height: 44px;
+  flex: 0 0 auto;
+  padding: 0 17px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: background 0.18s, border-color 0.18s;
+}
+
+.kt-settings-primary-button {
+  background: #397b55;
+  color: #fff;
+}
+
+.kt-settings-primary-button:hover:not(:disabled) {
+  background: #2e6847;
+}
+
+.kt-settings-primary-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.kt-settings-secondary-button {
+  border-color: #dfe7e0;
+  background: #fff;
+  color: #526257;
+}
+
+.kt-settings-secondary-button:hover {
+  background: #f5f8f5;
+}
+
+.kt-settings-hint {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin-top: 6px;
+  padding: 11px 12px;
+  border-radius: 8px;
+  background: #f5f8f5;
+}
+
+.kt-settings-hint > span {
+  width: 17px;
+  height: 17px;
+  flex: 0 0 17px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #a7b9aa;
+  border-radius: 50%;
+  color: #6d8975;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.kt-settings-hint p {
+  margin: 0;
+  color: #718076;
+  font-size: 11px;
+  line-height: 1.65;
+}
+
+.kt-settings-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 115px;
+  padding: 20px;
+  color: #89958d;
+  font-size: 13px;
+  text-align: center;
+}
+
+.kt-settings-state.error {
+  color: #b75b5b;
+}
+
+.kt-settings-state p {
+  margin: 0;
+}
+
+.kt-settings-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.kt-settings-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.kt-settings-table th {
+  padding: 12px 13px;
+  border-top: 1px solid #edf1ed;
+  border-bottom: 1px solid #e9eeea;
+  background: #fafcfa;
+  color: #89958d;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.55px;
+}
+
+.kt-settings-table td {
+  padding: 14px 13px;
+  border-bottom: 1px solid #edf1ed;
+  color: #526257;
+  font-size: 12px;
+  vertical-align: middle;
+}
+
+.kt-settings-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.kt-settings-email {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.kt-settings-avatar {
+  width: 35px;
+  height: 35px;
+  flex: 0 0 35px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: #edf4ee;
+  color: #47805a;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.kt-settings-email > div {
+  display: grid;
+  gap: 4px;
+}
+
+.kt-settings-email strong {
+  color: #394a3f;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.kt-settings-email small {
+  color: #97a198;
+  font-size: 10px;
+}
+
+.kt-settings-role {
+  display: inline-flex;
+  align-items: center;
+  min-height: 25px;
+  padding: 0 9px;
+  border-radius: 6px;
+  font-size: 10px;
+  font-weight: 750;
+}
+
+.kt-settings-role.owner {
+  background: #f5f0e3;
+  color: #8a713a;
+}
+
+.kt-settings-role.admin {
+  background: #eaf4ed;
+  color: #347b58;
+}
+
+.kt-settings-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.kt-settings-status > span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.kt-settings-status.active {
+  color: #39865a;
+}
+
+.kt-settings-status.inactive {
+  color: #b46a6a;
+}
+
+.kt-settings-status.waiting {
+  color: #a17c3f;
+}
+
+.kt-settings-date {
+  color: #7d8b81 !important;
+  font-size: 11px !important;
+}
+
+.kt-settings-action-heading {
+  text-align: right;
+}
+
+.kt-settings-row-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 7px;
+}
+
+.kt-settings-action-button,
+.kt-settings-revoke-button {
+  min-height: 31px;
+  padding: 0 10px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  font-size: 10px;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.kt-settings-action-button.activate {
+  border-color: #d7e9dc;
+  background: #edf6ef;
+  color: #347b50;
+}
+
+.kt-settings-action-button.deactivate {
+  border-color: #e8e5d9;
+  background: #faf8f0;
+  color: #8d7749;
+}
+
+.kt-settings-revoke-button {
+  border-color: #f0dddd;
+  background: #fff8f8;
+  color: #b65e5e;
+}
+
+.kt-settings-action-button:hover:not(:disabled),
+.kt-settings-revoke-button:hover:not(:disabled) {
+  filter: brightness(0.97);
+}
+
+.kt-settings-action-button:disabled,
+.kt-settings-revoke-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.kt-settings-protected {
+  display: block;
+  color: #9a8a64;
+  font-size: 10px;
+  font-weight: 650;
+  text-align: right;
+}
+
+.kt-settings-invitation-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.kt-settings-invitation {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 13px 0;
+  border-top: 1px solid #edf1ed;
+}
+
+.kt-settings-invitation:first-child {
+  border-top: 0;
+}
+
+.kt-settings-invitation-icon {
+  width: 37px;
+  height: 37px;
+  flex: 0 0 37px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: #edf3f8;
+  color: #557c9d;
+  font-size: 17px;
+}
+
+.kt-settings-invitation-copy {
+  display: grid;
+  flex: 1;
+  min-width: 0;
+  gap: 5px;
+}
+
+.kt-settings-invitation-copy strong {
+  overflow: hidden;
+  color: #394a3f;
+  font-size: 12px;
+  text-overflow: ellipsis;
+}
+
+.kt-settings-invitation-copy > span {
+  color: #929d95;
+  font-size: 10px;
+}
+
+.kt-settings-note {
+  padding: 16px 18px;
+  border: 1px solid #e7ede7;
+  border-radius: 10px;
+  background: #f8faf8;
+}
+
+.kt-settings-note strong {
+  color: #526257;
+  font-size: 12px;
+}
+
+.kt-settings-note p {
+  margin: 6px 0 0;
+  color: #829087;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+@media (max-width: 850px) {
+  .kt-settings-summary {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .kt-settings-summary .kt-settings-stat:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 600px) {
+  .kt-settings-card {
+    padding: 17px;
+  }
+
+  .kt-settings-summary {
+    grid-template-columns: 1fr;
+    gap: 11px;
+  }
+
+  .kt-settings-summary .kt-settings-stat:last-child {
+    grid-column: auto;
+  }
+
+  .kt-settings-stat {
+    min-height: 82px;
+    padding: 14px 16px;
+  }
+
+  .kt-admin-invite-controls {
+    flex-direction: column;
+  }
+
+  .kt-settings-primary-button {
+    width: 100%;
+  }
+
+  .kt-settings-card-heading {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .kt-settings-invitation {
+    flex-wrap: wrap;
+  }
+
+  .kt-settings-invitation-copy {
+    flex-basis: calc(100% - 55px);
+  }
+
+  .kt-settings-invitation .kt-settings-status {
+    margin-left: 50px;
+  }
+
+  .kt-settings-invitation .kt-settings-revoke-button {
+    margin-left: auto;
+  }
+}
+
+/* Admin permission management */
+.kt-settings-permission-button {
+  min-height: 31px;
+  padding: 0 11px;
+  border: 1px solid #dce9df;
+  border-radius: 7px;
+  background: #f0f6f1;
+  color: #397b55;
+  font-size: 10px;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.kt-settings-permission-button:hover:not(:disabled) {
+  background: #e7f1e9;
+}
+
+.kt-settings-permission-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.kt-admin-permission-panel {
+  padding: 20px;
+  border: 1px solid #e5ece6;
+  border-radius: 11px;
+  background: #fafcfa;
+  white-space: normal;
+}
+
+.kt-admin-permission-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 17px;
+}
+
+.kt-admin-permission-heading strong {
+  color: #35453b;
+  font: 800 14px "Manrope", sans-serif;
+}
+
+.kt-admin-permission-heading p {
+  margin: 6px 0 0;
+  color: #87938b;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.kt-admin-permission-heading > span {
+  flex: 0 0 auto;
+  padding: 6px 9px;
+  border-radius: 7px;
+  background: #edf4ee;
+  color: #477b56;
+  font-size: 10px;
+  font-weight: 750;
+}
+
+.kt-admin-permission-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.kt-admin-permission-option {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  min-width: 0;
+  padding: 13px;
+  border: 1px solid #e6ece7;
+  border-radius: 9px;
+  background: #fff;
+  cursor: pointer;
+  transition: border-color 0.18s, background 0.18s;
+}
+
+.kt-admin-permission-option:has(input:checked) {
+  border-color: #a9cbb2;
+  background: #f3f8f4;
+}
+
+.kt-admin-permission-option input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.kt-admin-permission-check {
+  position: relative;
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+  margin-top: 1px;
+  border: 1.5px solid #cbd7cd;
+  border-radius: 5px;
+  background: #fff;
+}
+
+.kt-admin-permission-option input:checked + .kt-admin-permission-check {
+  border-color: #397b55;
+  background: #397b55;
+}
+
+.kt-admin-permission-option input:checked + .kt-admin-permission-check::after {
+  position: absolute;
+  top: 2px;
+  left: 5px;
+  width: 5px;
+  height: 9px;
+  border: solid #fff;
+  border-width: 0 2px 2px 0;
+  content: "";
+  transform: rotate(45deg);
+}
+
+.kt-admin-permission-option input:focus-visible + .kt-admin-permission-check {
+  outline: 3px solid rgba(57, 123, 85, 0.2);
+  outline-offset: 2px;
+}
+
+.kt-admin-permission-copy {
+  display: grid;
+  min-width: 0;
+  gap: 5px;
+}
+
+.kt-admin-permission-copy strong {
+  color: #405247;
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.kt-admin-permission-copy small {
+  color: #89958d;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.kt-admin-permission-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 17px;
+  padding-top: 15px;
+  border-top: 1px solid #e8eee9;
+}
+
+@media (max-width: 700px) {
+  .kt-admin-permission-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .kt-admin-permission-heading {
+    flex-direction: column;
+  }
+
+  .kt-admin-permission-footer {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+
+  .kt-admin-permission-footer button {
+    width: 100%;
+  }
+
+  .kt-settings-row-actions {
+    flex-wrap: wrap;
+  }
+}
+
+/* =========================================
+   SETTINGS TYPOGRAPHY IMPROVEMENT
+   ========================================= */
+
+/* Judul halaman */
+.kt-settings-heading h1 {
+  font-size: 27px !important;
+  line-height: 1.35;
+}
+
+.kt-settings-heading p {
+  font-size: 15px !important;
+  line-height: 1.65;
+}
+
+/* Kartu statistik */
+.kt-settings-stat span {
+  font-size: 14px;
+}
+
+.kt-settings-stat strong {
+  font-size: 29px;
+}
+
+/* Judul dan deskripsi setiap bagian */
+.kt-settings-card-heading h2 {
+  font-size: 20px;
+}
+
+.kt-settings-card-heading p {
+  font-size: 15px;
+}
+
+/* Badge */
+.kt-settings-owner-label,
+.kt-settings-count {
+  min-height: 31px;
+  padding: 0 12px;
+  font-size: 12px;
+}
+
+/* Form undangan */
+.kt-admin-invite-form > label {
+  font-size: 14px;
+}
+
+.kt-admin-invite-controls input {
+  min-height: 48px;
+  font-size: 15px;
+}
+
+.kt-settings-primary-button,
+.kt-settings-secondary-button {
+  min-height: 46px;
+  font-size: 14px;
+}
+
+/* Informasi bantuan */
+.kt-settings-hint p {
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Tabel administrator */
+.kt-settings-table th {
+  padding: 15px 15px;
+  font-size: 12px;
+}
+
+.kt-settings-table td {
+  padding: 17px 15px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Email dan identitas */
+.kt-settings-avatar {
+  width: 40px;
+  height: 40px;
+  flex-basis: 40px;
+  font-size: 15px;
+}
+
+.kt-settings-email {
+  gap: 12px;
+}
+
+.kt-settings-email strong {
+  font-size: 14px;
+}
+
+.kt-settings-email small {
+  font-size: 12px;
+}
+
+/* Role dan status */
+.kt-settings-role {
+  min-height: 29px;
+  padding: 0 11px;
+  font-size: 12px;
+}
+
+.kt-settings-status {
+  font-size: 13px;
+}
+
+.kt-settings-date {
+  font-size: 13px !important;
+}
+
+/* Tombol tindakan tabel */
+.kt-settings-action-button,
+.kt-settings-revoke-button,
+.kt-settings-permission-button {
+  min-height: 36px;
+  padding: 0 12px;
+  font-size: 12px;
+}
+
+.kt-settings-protected {
+  font-size: 12px;
+}
+
+/* Daftar undangan */
+.kt-settings-invitation-icon {
+  width: 42px;
+  height: 42px;
+  flex-basis: 42px;
+}
+
+.kt-settings-invitation-copy strong {
+  font-size: 14px;
+}
+
+.kt-settings-invitation-copy > span {
+  font-size: 12px;
+}
+
+/* Catatan */
+.kt-settings-note strong {
+  font-size: 14px;
+}
+
+.kt-settings-note p {
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+/* Panel hak akses */
+.kt-admin-permission-heading strong {
+  font-size: 17px;
+}
+
+.kt-admin-permission-heading p {
+  font-size: 13px;
+}
+
+.kt-admin-permission-heading > span {
+  font-size: 12px;
+}
+
+.kt-admin-permission-option {
+  padding: 15px;
+}
+
+.kt-admin-permission-copy strong {
+  font-size: 14px;
+}
+
+.kt-admin-permission-copy small {
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+  .kt-settings-heading h1 {
+    font-size: 23px !important;
+  }
+
+  .kt-settings-card-heading h2 {
+    font-size: 18px;
+  }
+
+  .kt-settings-table th {
+    font-size: 11px;
+  }
+
+  .kt-settings-table td {
+    font-size: 13px;
+  }
+}
+

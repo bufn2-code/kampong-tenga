@@ -1,0 +1,270 @@
+
+.kt-toast-container {
+  position: fixed;
+  top: 24px;
+  right: 24px;
+  z-index: 10000;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: min(390px, calc(100vw - 32px));
+  pointer-events: none;
+}
+
+.kt-toast {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 16px;
+  background: #ffffff;
+  border: 1px solid #e8ede8;
+  border-radius: 13px;
+  box-shadow: 0 10px 35px rgba(35, 53, 40, 0.13);
+  pointer-events: auto;
+  animation: kt-toast-enter 0.25s ease-out;
+}
+
+.kt-toast-success {
+  border-left: 4px solid #6d9b78;
+}
+
+.kt-toast-error {
+  border-left: 4px solid #d46c6c;
+}
+
+.kt-toast-warning {
+  border-left: 4px solid #d4a34f;
+}
+
+.kt-toast-info {
+  border-left: 4px solid #7394ae;
+}
+
+.kt-toast-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 30px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.kt-toast-success .kt-toast-icon {
+  color: #477653;
+  background: #eaf3eb;
+}
+
+.kt-toast-error .kt-toast-icon {
+  color: #b84e4e;
+  background: #faeeee;
+}
+
+.kt-toast-warning .kt-toast-icon {
+  color: #9a702d;
+  background: #faf3e5;
+}
+
+.kt-toast-info .kt-toast-icon {
+  color: #52758f;
+  background: #edf3f7;
+}
+
+.kt-toast-content {
+  flex: 1;
+  min-width: 0;
+  padding-top: 1px;
+}
+
+.kt-toast-content strong {
+  display: block;
+  color: #26372c;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.kt-toast-content p {
+  margin: 3px 0 0;
+  color: #718075;
+  font-size: 12px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.kt-toast-close {
+  flex: 0 0 25px;
+  width: 25px;
+  height: 25px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: #89948c;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.kt-toast-close:hover {
+  background: #f1f4f1;
+  color: #35483a;
+}
+
+.kt-confirm-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 10001;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(24, 35, 27, 0.42);
+  backdrop-filter: blur(3px);
+  animation: kt-confirm-fade 0.18s ease-out;
+}
+
+.kt-confirm-dialog {
+  width: min(420px, 100%);
+  padding: 28px;
+  border: 1px solid #e9eee9;
+  border-radius: 17px;
+  background: #ffffff;
+  box-shadow: 0 20px 65px rgba(24, 35, 27, 0.2);
+  text-align: center;
+  animation: kt-confirm-enter 0.22s ease-out;
+}
+
+.kt-confirm-icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 17px;
+  border-radius: 50%;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.kt-confirm-icon.danger {
+  color: #bd5c5c;
+  background: #faeeee;
+}
+
+.kt-confirm-icon.primary {
+  color: #588064;
+  background: #edf4ee;
+}
+
+.kt-confirm-dialog h2 {
+  margin: 0;
+  color: #26372c;
+  font-size: 18px;
+  font-weight: 750;
+}
+
+.kt-confirm-dialog p {
+  margin: 10px 0 24px;
+  color: #718075;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.kt-confirm-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.kt-confirm-actions button {
+  min-height: 41px;
+  padding: 0 19px;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.18s ease, transform 0.18s ease;
+}
+
+.kt-confirm-actions button:active {
+  transform: scale(0.98);
+}
+
+.kt-confirm-cancel {
+  border: 1px solid #e2e8e2;
+  background: #ffffff;
+  color: #657369;
+}
+
+.kt-confirm-cancel:hover {
+  background: #f5f7f5;
+}
+
+.kt-confirm-submit {
+  border: 1px solid #638b6b;
+  background: #638b6b;
+  color: #ffffff;
+}
+
+.kt-confirm-submit:hover {
+  background: #527a5b;
+}
+
+.kt-confirm-submit.danger {
+  border-color: #bd6666;
+  background: #bd6666;
+}
+
+.kt-confirm-submit.danger:hover {
+  background: #a95252;
+}
+
+@keyframes kt-toast-enter {
+  from {
+    opacity: 0;
+    transform: translateX(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes kt-confirm-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes kt-confirm-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 600px) {
+  .kt-toast-container {
+    top: 12px;
+    right: 12px;
+    width: calc(100vw - 24px);
+  }
+
+  .kt-confirm-dialog {
+    padding: 23px 19px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kt-toast,
+  .kt-confirm-backdrop,
+  .kt-confirm-dialog {
+    animation: none;
+  }
+}

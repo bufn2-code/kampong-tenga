@@ -1,0 +1,745 @@
+﻿.customer-auth-page {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 20px 14px;
+  background: #f3f7f2;
+  color: #24352a;
+  font-family: inherit;
+}
+
+.customer-auth-card {
+  width: min(100%, 420px);
+  padding: 25px;
+  background: #fff;
+  border: 1px solid #e5ece4;
+  border-radius: 19px;
+  box-shadow: 0 16px 45px rgba(29, 65, 39, .12);
+}
+
+.customer-profile-card {
+  width: min(100%, 540px);
+}
+
+.customer-auth-brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-bottom: 23px;
+  color: #245b35;
+  font-weight: 800;
+  font-size: 16px;
+}
+
+.customer-auth-logo {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  flex: 0 0 42px;
+  border-radius: 12px;
+  background: #e9f4e9;
+  color: #28733c;
+  font-weight: 900;
+}
+
+.customer-auth-logo svg {
+  width: 32px;
+  height: 30px;
+}
+
+.customer-auth-heading {
+  margin-bottom: 21px;
+}
+
+.customer-auth-eyebrow {
+  display: block;
+  margin-bottom: 7px;
+  color: #478052;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.1px;
+}
+
+.customer-auth-heading h1 {
+  margin: 0 0 8px;
+  color: #203b29;
+  font-size: 25px;
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -.5px;
+}
+
+.customer-auth-heading p {
+  margin: 0;
+  color: #718075;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.customer-google-button {
+  width: 100%;
+  min-height: 49px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  border: 1px solid #dce5dd;
+  border-radius: 11px;
+  background: #fff;
+  color: #26372b;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background .18s, border-color .18s, transform .18s;
+}
+
+.customer-google-button:hover {
+  background: #f8fbf8;
+  border-color: #a9c5ad;
+}
+
+.customer-google-button:active {
+  transform: scale(.99);
+}
+
+.customer-google-button:disabled {
+  opacity: .65;
+  cursor: wait;
+}
+
+.customer-google-button svg {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 20px;
+}
+
+.customer-auth-footnote {
+  margin: 15px 0 0;
+  padding-top: 13px;
+  border-top: 1px solid #edf1ec;
+  color: #879289;
+  font-size: 10.5px;
+  line-height: 1.55;
+  text-align: center;
+}
+
+.customer-signed-in {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin: 0 0 22px;
+  padding: 12px;
+  border: 1px solid #e8eee8;
+  border-radius: 13px;
+  background: #f9fbf9;
+}
+
+.customer-avatar {
+  width: 39px;
+  height: 39px;
+  display: grid;
+  place-items: center;
+  flex: 0 0 39px;
+  border-radius: 50%;
+  background: #e1efe2;
+  color: #347344;
+  font-weight: 800;
+}
+
+.customer-signed-in div {
+  min-width: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.customer-signed-in strong {
+  overflow: hidden;
+  color: #304536;
+  font-size: 13px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.customer-signed-in span:not(.customer-avatar) {
+  overflow: hidden;
+  color: #839087;
+  font-size: 11px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.customer-signed-in button {
+  border: 0;
+  background: transparent;
+  color: #b34b43;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.customer-profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.customer-profile-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #344b3a;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.customer-profile-form label > span,
+.customer-location-heading label > span {
+  color: #d45a4f;
+}
+
+.customer-profile-form input,
+.customer-profile-form textarea,
+.customer-profile-form select {
+  width: 100%;
+  min-height: 48px;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border: 1px solid #dce6dd;
+  border-radius: 10px;
+  outline: none;
+  background: #fff;
+  color: #26372b;
+  font: inherit;
+  font-size: 14px;
+}
+
+.customer-profile-form textarea {
+  min-height: 100px;
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.customer-profile-form input:focus,
+.customer-profile-form textarea:focus,
+.customer-profile-form select:focus {
+  border-color: #5c9b68;
+  box-shadow: 0 0 0 3px rgba(76, 145, 88, .12);
+}
+
+.customer-profile-form label small {
+  color: #849087;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.customer-location-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.customer-location-heading label {
+  display: block;
+}
+
+.customer-gps-button {
+  min-height: 37px;
+  padding: 0 12px;
+  border: 1px solid #bcd6bf;
+  border-radius: 9px;
+  background: #f2f8f2;
+  color: #347344;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.customer-gps-button:disabled {
+  opacity: .6;
+  cursor: wait;
+}
+
+.customer-coordinate-note {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 12px;
+  border: 1px solid #d8ead9;
+  border-radius: 10px;
+  background: #f3faf3;
+}
+
+.customer-coordinate-note strong {
+  color: #347344;
+  font-size: 12px;
+}
+
+.customer-coordinate-note span {
+  color: #607465;
+  font-size: 12px;
+}
+
+.customer-coordinate-note button {
+  align-self: flex-start;
+  margin-top: 4px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #a44e45;
+  font: inherit;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.customer-profile-submit {
+  width: 100%;
+  min-height: 52px;
+  margin-top: 4px;
+  border: 0;
+  border-radius: 11px;
+  background: #28733e;
+  color: #fff;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background .18s, transform .18s;
+}
+
+.customer-profile-submit:hover {
+  background: #205e33;
+}
+
+.customer-profile-submit:active {
+  transform: scale(.99);
+}
+
+.customer-profile-submit:disabled {
+  opacity: .65;
+  cursor: wait;
+}
+
+.customer-auth-error,
+.customer-auth-message {
+  margin: 0 0 15px;
+  padding: 11px 12px;
+  border-radius: 10px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.customer-auth-error {
+  border: 1px solid #f0d2cf;
+  background: #fff6f5;
+  color: #a3443d;
+}
+
+.customer-auth-message {
+  border: 1px solid #d4e9d6;
+  background: #f3faf3;
+  color: #347344;
+}
+
+.customer-auth-loading {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #f3f7f2;
+  color: #315c3b;
+  font-family: inherit;
+}
+
+.customer-auth-loading strong {
+  font-size: 17px;
+}
+
+.customer-auth-loading span {
+  color: #829087;
+  font-size: 13px;
+}
+
+.customer-auth-spinner {
+  width: 30px;
+  height: 30px;
+  margin-bottom: 7px;
+  border: 3px solid #dcebdd;
+  border-top-color: #39804a;
+  border-radius: 50%;
+  animation: customer-auth-spin .8s linear infinite;
+}
+
+@keyframes customer-auth-spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Popup login */
+.customer-auth-overlay {
+  background: rgba(17, 35, 23, .58) !important;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.customer-auth-overlay .customer-auth-page {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 20px 14px;
+  background: transparent;
+}
+
+.customer-auth-overlay .customer-login-card {
+  width: min(100%, 390px);
+  padding: 24px;
+  border-radius: 18px;
+  box-shadow: 0 22px 65px rgba(0,0,0,.2);
+}
+
+.customer-auth-overlay .customer-login-card .customer-auth-brand {
+  margin-bottom: 22px;
+  font-size: 16px;
+}
+
+.customer-auth-overlay .customer-login-card .customer-auth-heading {
+  margin-bottom: 19px;
+}
+
+.customer-auth-overlay .customer-login-card .customer-auth-heading h1 {
+  font-size: 25px;
+}
+
+.customer-auth-overlay .customer-login-card .customer-auth-heading p {
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.customer-auth-overlay .customer-login-card .customer-auth-footnote {
+  margin-top: 14px;
+  padding-top: 12px;
+  font-size: 10.5px;
+}
+
+.customer-auth-overlay .customer-profile-card {
+  width: min(100%, 540px);
+  max-height: calc(100dvh - 36px);
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+
+.customer-auth-overlay .customer-auth-loading {
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: transparent;
+  color: #fff;
+}
+
+.customer-auth-overlay .customer-auth-loading span {
+  color: rgba(255,255,255,.8);
+}
+
+.customer-auth-overlay .customer-auth-spinner {
+  border-color: rgba(255,255,255,.3);
+  border-top-color: #fff;
+}
+
+@media (max-width: 520px) {
+  .customer-auth-overlay .customer-auth-page {
+    padding: 16px 12px;
+  }
+
+  .customer-auth-overlay .customer-login-card {
+    width: 100%;
+    padding: 22px 20px;
+  }
+
+  .customer-auth-overlay .customer-profile-card {
+    max-height: calc(100dvh - 28px);
+  }
+}
+
+/* =========================================
+   KAMPONG TENGA - CENTERED LOGIN DESIGN
+========================================= */
+
+.customer-auth-overlay .customer-login-card {
+  width: min(100%, 390px);
+  padding: 28px 27px 24px;
+  border: 1px solid #e7eee6;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, .22);
+  text-align: center;
+}
+
+.customer-auth-overlay .customer-login-card .customer-auth-brand {
+  justify-content: center;
+  width: 100%;
+  gap: 10px;
+  margin: 0 auto 23px;
+  color: #245b35;
+  font-size: 17px;
+  font-weight: 850;
+  letter-spacing: -.35px;
+}
+
+.customer-auth-overlay .customer-login-card .customer-auth-logo {
+  width: 44px;
+  height: 44px;
+  flex: 0 0 44px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #dcebdc;
+  border-radius: 13px;
+  background: #eff7ed;
+  color: #28733c;
+}
+
+.customer-auth-overlay .customer-login-card .customer-auth-logo svg {
+  width: 34px;
+  height: 31px;
+}
+
+.customer-auth-overlay .customer-login-card .customer-auth-heading {
+  margin: 0 0 21px;
+  text-align: center;
+}
+
+.customer-auth-overlay .customer-login-card .customer-auth-eyebrow {
+  justify-content: center;
+  margin-bottom: 9px;
+  color: #4b8754;
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: 1.5px;
+}
+
+.customer-auth-overlay .customer-login-card .customer-auth-eyebrow::before {
+  display: none;
+}
+
+.customer-auth-overlay .customer-login-card .customer-auth-heading h1 {
+  max-width: none;
+  margin: 0 0 9px;
+  color: #203b29;
+  font-size: 25px;
+  font-weight: 850;
+  line-height: 1.25;
+  letter-spacing: -.65px;
+}
+
+.customer-auth-overlay .customer-login-card .customer-auth-heading p {
+  max-width: 310px;
+  margin: 0 auto;
+  color: #748176;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.customer-auth-overlay .customer-login-card .customer-auth-error {
+  text-align: left;
+}
+
+.customer-auth-overlay .customer-login-card .customer-google-button {
+  min-height: 51px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  padding: 0 17px;
+  border: 1px solid #245e35;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #286b3b, #1e5830);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 750;
+  box-shadow: 0 5px 13px rgba(35, 103, 54, .19);
+  transition: background .2s, box-shadow .2s, transform .2s;
+}
+
+.customer-auth-overlay .customer-login-card .customer-google-button:hover {
+  border-color: #194b2a;
+  background: linear-gradient(135deg, #205f33, #174927);
+  box-shadow: 0 7px 17px rgba(35, 103, 54, .25);
+  transform: translateY(-1px);
+}
+
+.customer-auth-overlay .customer-login-card .customer-google-button:active {
+  transform: translateY(0) scale(.985);
+}
+
+.customer-auth-overlay .customer-login-card .customer-google-icon {
+  width: 29px;
+  height: 29px;
+  flex: 0 0 29px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #ffffff;
+}
+
+.customer-auth-overlay .customer-login-card .customer-google-icon svg {
+  width: 17px;
+  height: 17px;
+}
+
+.customer-auth-overlay .customer-login-card .customer-auth-footnote {
+  max-width: 310px;
+  margin: 15px auto 0;
+  padding-top: 13px;
+  border-top: 1px solid #edf1ec;
+  color: #849087;
+  font-size: 10.5px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+@media (max-width: 520px) {
+  .customer-auth-overlay .customer-login-card {
+    width: min(100%, 390px);
+    padding: 25px 21px 22px;
+    border-radius: 18px;
+  }
+
+  .customer-auth-overlay .customer-login-card .customer-auth-brand {
+    margin-bottom: 21px;
+  }
+
+  .customer-auth-overlay .customer-login-card .customer-auth-heading h1 {
+    font-size: 24px;
+  }
+}
+
+/* Tampilan autentikasi terintegrasi di halaman aplikasi */
+.home-content .customer-auth-page {
+  min-height: 0 !important;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 18px 0 28px;
+  background: transparent !important;
+}
+
+.home-content .customer-auth-loading {
+  min-height: 190px !important;
+  background: transparent !important;
+  color: #315c3b;
+}
+
+.home-content .customer-auth-loading span {
+  color: #829087;
+}
+
+.home-content .customer-profile-card {
+  max-height: none !important;
+  overflow: visible !important;
+}
+
+.home-content .customer-login-card {
+  text-align: center;
+}
+
+.home-content .customer-login-card .customer-auth-brand,
+.home-content .customer-login-card .customer-auth-heading {
+  justify-content: center;
+  text-align: center;
+}
+
+@media (max-width: 699px) {
+  .home-content .customer-auth-page {
+    padding: 14px 0 25px;
+  }
+
+  .home-content .customer-auth-loading {
+    min-height: 170px !important;
+  }
+}
+
+.customer-auth-logo img {
+  display: block;
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+}
+
+/* Perbaikan logo login: PNG transparan dan benar-benar di tengah */
+.customer-auth-overlay .customer-login-card .customer-auth-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  gap: 0;
+  margin: 0 auto 23px;
+}
+
+.customer-auth-overlay .customer-login-card .customer-auth-logo {
+  width: 112px;
+  height: 112px;
+  flex: 0 0 112px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
+}
+
+.customer-auth-overlay .customer-login-card .customer-auth-logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: transparent;
+}
+
+
+/* FIX FINAL: logo PNG transparan pada semua tampilan login */
+.customer-login-card .customer-auth-brand {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100% !important;
+  gap: 0 !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+.customer-login-card .customer-auth-logo {
+  width: 120px !important;
+  height: 120px !important;
+  flex: 0 0 120px !important;
+  display: grid !important;
+  place-items: center !important;
+  padding: 0 !important;
+  border: none !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  overflow: visible !important;
+}
+
+.customer-login-card .customer-auth-logo img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+

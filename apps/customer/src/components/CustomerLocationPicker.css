@@ -1,0 +1,69 @@
+.customer-location-picker {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  width: 100%;
+  margin: 10px 0;
+}
+
+.customer-location-picker-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.customer-location-picker-heading strong {
+  color: #347344;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.customer-location-picker-heading span,
+.customer-location-map-note {
+  color: #718174;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.customer-location-map {
+  position: relative;
+  width: 100%;
+  height: 290px;
+  overflow: hidden;
+  border: 1px solid #d9e5d8;
+  border-radius: 12px;
+  background: #edf2eb;
+  isolation: isolate;
+}
+
+.customer-location-map .leaflet-container {
+  width: 100%;
+  height: 100%;
+  font-family: inherit;
+  z-index: 0;
+  background: #e8eee7;
+}
+
+.customer-location-map .leaflet-control-attribution {
+  font-size: 9px;
+}
+
+.customer-location-map-error {
+  position: absolute;
+  z-index: 500;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+  padding: 10px 12px;
+  border: 1px solid #e7c7a3;
+  border-radius: 9px;
+  background: rgba(255, 250, 241, 0.96);
+  color: #815321;
+  font-size: 12px;
+  line-height: 1.45;
+  pointer-events: none;
+}
+
+.customer-location-map-note {
+  margin: 0;
+}

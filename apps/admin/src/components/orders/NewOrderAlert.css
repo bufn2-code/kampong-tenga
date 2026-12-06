@@ -1,0 +1,237 @@
+﻿.kt-new-order-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 20000;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(19, 31, 22, 0.68);
+  backdrop-filter: blur(5px);
+  animation: kt-new-order-fade 0.2s ease-out;
+}
+
+.kt-new-order-alert {
+  position: relative;
+  width: min(470px, 100%);
+  padding: 32px;
+  border: 1px solid #e4ece5;
+  border-radius: 22px;
+  background: #ffffff;
+  box-shadow: 0 25px 90px rgba(0, 0, 0, 0.28);
+  text-align: center;
+  animation: kt-new-order-enter 0.28s ease-out;
+}
+
+.kt-new-order-icon {
+  display: grid;
+  place-items: center;
+  width: 76px;
+  height: 76px;
+  margin: 0 auto 17px;
+  border-radius: 22px;
+  color: #a56c18;
+  background: #fff4df;
+}
+
+.kt-new-order-icon svg {
+  width: 43px;
+  height: 43px;
+}
+
+.kt-new-order-label {
+  color: #a56c18;
+  font-size: 11px;
+  font-weight: 850;
+  letter-spacing: 2px;
+}
+
+.kt-new-order-alert h2 {
+  margin: 9px 0 7px;
+  color: #26372c;
+  font-size: 27px;
+  font-weight: 850;
+  line-height: 1.25;
+}
+
+.kt-new-order-alert > p {
+  margin: 0;
+  color: #758178;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.kt-new-order-details {
+  display: grid;
+  gap: 0;
+  margin: 24px 0 18px;
+  padding: 5px 17px;
+  border: 1px solid #e9eee9;
+  border-radius: 13px;
+  background: #fafcf9;
+  text-align: left;
+}
+
+.kt-new-order-details > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 43px;
+  border-bottom: 1px solid #edf1ed;
+}
+
+.kt-new-order-details > div:last-child {
+  border-bottom: 0;
+}
+
+.kt-new-order-details span {
+  color: #78847a;
+  font-size: 12px;
+}
+
+.kt-new-order-details strong {
+  color: #2d4032;
+  font-size: 13px;
+  font-weight: 750;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.kt-new-order-details .kt-new-order-status {
+  color: #a56c18;
+}
+
+.kt-new-order-sound {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 43px;
+  margin-bottom: 17px;
+  border: 1px solid #dce8dc;
+  border-radius: 10px;
+  color: #477653;
+  background: #f1f7f1;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.kt-new-order-sound:hover {
+  background: #e8f2e8;
+}
+
+.kt-new-order-sound svg {
+  width: 19px;
+  height: 19px;
+}
+
+.kt-new-order-sound-enabled {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 0 0 17px;
+  color: #477653;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.kt-new-order-sound-enabled span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #58a36a;
+  box-shadow: 0 0 0 4px #e8f4e9;
+}
+
+.kt-new-order-actions {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 10px;
+}
+
+.kt-new-order-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 48px;
+  padding: 0 15px;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: background 0.18s ease, transform 0.18s ease;
+}
+
+.kt-new-order-actions button:active {
+  transform: scale(0.98);
+}
+
+.kt-new-order-dismiss {
+  border: 1px solid #e1e8e1;
+  color: #66746a;
+  background: #ffffff;
+}
+
+.kt-new-order-dismiss:hover {
+  background: #f5f7f5;
+}
+
+.kt-new-order-view {
+  border: 1px solid #56815f;
+  color: #ffffff;
+  background: #56815f;
+}
+
+.kt-new-order-view:hover {
+  background: #456e4e;
+}
+
+.kt-new-order-view svg {
+  width: 17px;
+  height: 17px;
+}
+
+@keyframes kt-new-order-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes kt-new-order-enter {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 480px) {
+  .kt-new-order-alert {
+    padding: 25px 19px;
+    border-radius: 17px;
+  }
+
+  .kt-new-order-alert h2 {
+    font-size: 23px;
+  }
+
+  .kt-new-order-details {
+    padding-right: 12px;
+    padding-left: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kt-new-order-backdrop,
+  .kt-new-order-alert {
+    animation: none;
+  }
+}

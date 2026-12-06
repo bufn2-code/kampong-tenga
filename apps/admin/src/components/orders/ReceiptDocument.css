@@ -1,0 +1,141 @@
+
+.kt-receipt-paper {
+  box-sizing: border-box;
+  width: 58mm;
+  min-width: 58mm;
+  padding: 8mm 4mm;
+  margin: 0 auto;
+  background: #fff;
+  color: #222;
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.kt-receipt-paper.wide {
+  width: 80mm;
+  min-width: 80mm;
+}
+
+.kt-receipt-paper h2 {
+  margin: 0 0 4px;
+  font-size: 17px;
+  font-weight: 800;
+  text-align: center;
+}
+
+.kt-receipt-paper > strong,
+.kt-receipt-paper > p {
+  display: block;
+  margin: 3px 0;
+  text-align: center;
+}
+
+.kt-preview-receipt-title {
+  font-size: 10px;
+}
+
+.kt-preview-divider {
+  margin: 9px 0;
+  border-top: 1px dashed #999;
+}
+
+.kt-preview-center {
+  display: grid;
+  gap: 2px;
+  text-align: center;
+}
+
+.kt-preview-center strong {
+  font-size: 13px;
+}
+
+.kt-preview-center small {
+  color: #777;
+  font-size: 9px;
+}
+
+.kt-preview-line,
+.kt-preview-product > div,
+.kt-preview-total {
+  display: flex;
+  justify-content: space-between;
+  gap: 9px;
+  margin: 5px 0;
+}
+
+.kt-preview-line > span:first-child {
+  color: #555;
+}
+
+.kt-preview-line > span,
+.kt-preview-line > strong,
+.kt-preview-product > div > span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.kt-preview-line > span:last-child,
+.kt-preview-line > strong {
+  text-align: right;
+}
+
+.kt-preview-product {
+  margin: 8px 0;
+}
+
+.kt-preview-product > strong {
+  display: block;
+  margin-bottom: 3px;
+}
+
+.kt-preview-product > div {
+  font-size: 9px;
+}
+
+.kt-preview-total {
+  padding-top: 7px;
+  border-top: 1px solid #777;
+  font-size: 12px;
+}
+
+.kt-receipt-paper .kt-preview-footer-message {
+  margin-top: 12px;
+  font-size: 13px;
+  text-align: center;
+}
+
+.kt-receipt-paper .kt-preview-footer-note {
+  margin-top: 5px;
+  color: #555;
+  font-size: 9px;
+}
+
+.kt-receipt-capture-host {
+  position: fixed;
+  top: 0;
+  left: -10000px;
+  z-index: 9999;
+  width: max-content;
+  background: #fff;
+  pointer-events: none;
+}
+
+@media print {
+  @page {
+    margin: 0;
+  }
+
+  html,
+  body {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #fff !important;
+  }
+
+  .kt-receipt-paper {
+    margin: 0 auto !important;
+    box-shadow: none !important;
+  }
+}

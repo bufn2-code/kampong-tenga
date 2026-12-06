@@ -1,0 +1,72 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+**/dist/
+build/
+coverage/
+
+# Environment variables and secrets
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Vercel
+.vercel/
+
+# Logs and caches
+*.log
+.cache/
+.turbo/
+
+# Local IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Android generated files
+**/.gradle/
+**/local.properties
+**/android/build/
+**/android/app/build/
+
+# Signing credentials
+*.jks
+*.keystore
+key.properties
+
+# Project backups
+*.backup-*
+backups/
+backup-*/
+
+# Generated installers and archives
+*.apk
+*.aab
+*.zip
+
+# Local diagnostic logs
+blank-screen-log.txt
+google-login-log.txt
+kampong-tenga-login-error.txt
+
+# Editor and recovery backups
+*.bak
+*.bak-*
+*.backup
+*.backup-*
+*.before-*
+*.corrupted-*
+*.recovery-*
+*.gps-backup
+*.preview-backup
+*.icons-backup
+
+# Android Firebase config (not needed for Vercel admin)
+apps/customer/android/app/google-services.json

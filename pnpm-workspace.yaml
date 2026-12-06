@@ -1,4 +1,4 @@
-packages:
+﻿packages:
   - "apps/*"
   - "packages/*"
 allowBuilds:
@@ -6,5 +6,6 @@ allowBuilds:
   core-js: set this to true or false
   protobufjs: true
 
-onlyBuiltDependencies:
-  - core-js
+allowBuilds:
+  core-js: true
+
